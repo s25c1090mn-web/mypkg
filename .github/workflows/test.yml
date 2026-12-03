@@ -9,4 +9,4 @@ jobs:
         with:
           path: ros2_privaye_ws/src/lesson10  #ワークスペースの形でリポジトリを配置
       - name: build and test
-        run: bash -xv ./ros2_private_ws/src/mypkg/test/test.bash $GITHUB_WORKSPACE
+        run: bash -xv ./ros2_private_ws/src/lesson10/test/test.bash $GITHUB_WORKSPACE
