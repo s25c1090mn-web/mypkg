@@ -3,7 +3,7 @@
 dir=~
 [ "$1" != "" ] && dir="$1"
 
-cd "$dir/ros2_private_ws"
+cd "$dir/ros2_ws"
 
 source /opt/ros/jazzy/setup.bash
 
