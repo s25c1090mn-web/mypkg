@@ -3,7 +3,7 @@ on: push
 jobs:
   test:
     runs-on: ubuntu-latest
-    container: ros:lyrical           #ROS 2 Jazzyの公式コンテナを使う
+    container: ros:jazzy           #ROS 2 Jazzyの公式コンテナを使う
     steps:
       - uses: actions/checkout@v4
         with:
